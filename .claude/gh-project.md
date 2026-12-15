@@ -1,7 +1,8 @@
 # Coordenadas de GitHub — Fri€nds
 
-Datos concretos de este repo para la skill `gh-workflow` y el agente `gh-ops`.
-El *cómo* es genérico y vive a nivel de usuario; aquí solo está el *dónde*.
+Datos concretos de este repo para la skill `gh-flow:gh-workflow` y el agente `gh-flow:gh-ops`.
+El *cómo* es genérico y viene del plugin `gh-flow` (repo `MrClit/claude-config`, activado en
+`.claude/settings.json`); aquí solo está el *dónde*.
 
 ## Repo
 
