@@ -11,5 +11,16 @@
       "Bash(pnpm --filter @friends/backend test:run)",
       "Bash(pnpm --filter @friends/backend check:backend)"
     ]
+  },
+  "extraKnownMarketplaces": {
+    "mrclit": {
+      "source": {
+        "source": "github",
+        "repo": "MrClit/claude-config"
+      }
+    }
+  },
+  "enabledPlugins": {
+    "gh-flow@mrclit": true
   }
 }
